@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow>=2.14
+keras-tuner
+yfinance
+ta-lib
+tpqoa
+joblib
